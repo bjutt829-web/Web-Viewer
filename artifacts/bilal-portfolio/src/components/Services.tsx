@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Monitor, ShoppingCart, Layout, Briefcase } from "lucide-react";
+import { Monitor } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 export default function Services() {
@@ -8,21 +8,6 @@ export default function Services() {
       icon: <Monitor className="w-10 h-10" />,
       title: "Business Website",
       description: "Professional corporate websites to showcase your brand, services, and company culture."
-    },
-    {
-      icon: <ShoppingCart className="w-10 h-10" />,
-      title: "E-Commerce Website",
-      description: "Robust online stores with secure checkout, product management, and inventory tracking."
-    },
-    {
-      icon: <Layout className="w-10 h-10" />,
-      title: "Landing Page",
-      description: "High-converting single pages designed specifically for marketing campaigns and lead generation."
-    },
-    {
-      icon: <Briefcase className="w-10 h-10" />,
-      title: "Portfolio Website",
-      description: "Elegant personal websites to display your work, skills, and professional achievements."
     }
   ];
 

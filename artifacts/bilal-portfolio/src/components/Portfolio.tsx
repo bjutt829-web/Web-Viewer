@@ -9,34 +9,13 @@ const projects = [
     category: "Business",
     description: "Corporate website for a financial advisory firm.",
     color: "from-blue-500/20 to-cyan-500/20"
-  },
-  {
-    id: 2,
-    title: "Lumina Store",
-    category: "E-Commerce",
-    description: "Modern online fashion retailer with full cart functionality.",
-    color: "from-purple-500/20 to-pink-500/20"
-  },
-  {
-    id: 3,
-    title: "SaaS Product Launch",
-    category: "Landing Pages",
-    description: "High-conversion landing page for a new software tool.",
-    color: "from-emerald-500/20 to-teal-500/20"
-  },
-  {
-    id: 4,
-    title: "Creative Studio",
-    category: "Portfolio",
-    description: "Minimalist portfolio for a design agency.",
-    color: "from-orange-500/20 to-amber-500/20"
   }
 ];
 
 export default function Portfolio() {
   const [filter, setFilter] = useState("All");
   
-  const categories = ["All", "Business", "E-Commerce", "Landing Pages", "Portfolio"];
+  const categories = ["All", "Business"];
   
   const filteredProjects = filter === "All" 
     ? projects 
