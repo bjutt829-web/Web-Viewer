@@ -1,8 +1,9 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Code2, LayoutTemplate, Smartphone } from "lucide-react";
+import { Phone } from "lucide-react";
 import { motion } from "framer-motion";
 import { SiReact, SiFigma } from "react-icons/si";
 import { Server } from "lucide-react";
+import bilalPhoto from "/bilal-photo.png";
 
 export default function Hero() {
   const scrollTo = (id: string) => {
@@ -57,33 +58,14 @@ export default function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <div className="aspect-square relative rounded-[2.5rem] bg-gradient-to-tr from-primary/20 via-primary/5 to-transparent border border-white/50 dark:border-white/10 shadow-2xl overflow-hidden flex items-center justify-center">
+          <div className="relative rounded-[2.5rem] bg-gradient-to-tr from-primary/20 via-primary/5 to-slate-100 dark:to-slate-900 overflow-visible flex items-end justify-center pt-8">
             
-            {/* Background elements */}
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
-            
-            {/* Central abstract element representing code/structure */}
-            <div className="relative z-10 w-3/4 h-3/4 bg-white dark:bg-slate-900 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-800 p-6 flex flex-col gap-4">
-              <div className="flex gap-2 mb-2">
-                <div className="w-3 h-3 rounded-full bg-red-400"></div>
-                <div className="w-3 h-3 rounded-full bg-amber-400"></div>
-                <div className="w-3 h-3 rounded-full bg-green-400"></div>
-              </div>
-              <div className="w-3/4 h-4 bg-slate-100 dark:bg-slate-800 rounded"></div>
-              <div className="w-full h-4 bg-slate-100 dark:bg-slate-800 rounded"></div>
-              <div className="w-5/6 h-4 bg-slate-100 dark:bg-slate-800 rounded"></div>
-              <div className="mt-auto flex justify-between">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
-                  <Code2 className="w-6 h-6" />
-                </div>
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
-                  <LayoutTemplate className="w-6 h-6" />
-                </div>
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
-                  <Smartphone className="w-6 h-6" />
-                </div>
-              </div>
-            </div>
+            {/* Actual photo */}
+            <img
+              src={bilalPhoto}
+              alt="Bilal — Professional Web Developer"
+              className="relative z-10 w-full max-w-sm lg:max-w-md object-contain drop-shadow-2xl"
+            />
 
             {/* Floating Badges */}
             <motion.div 
