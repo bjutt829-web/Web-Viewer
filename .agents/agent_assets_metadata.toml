@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "DyeGuruNu4qboh5KU3E8n"
+uri = "file://bilal-portfolio.zip"
+type = "unspecified"
+title = "Bilal Portfolio — Complete Source Code"

@@ -7,6 +7,7 @@ import Stats from "@/components/Stats";
 import Testimonials from "@/components/Testimonials";
 import CtaBanner from "@/components/CtaBanner";
 import Footer from "@/components/Footer";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <CtaBanner />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }
