@@ -12,3 +12,9 @@ id = "yuU5L52Tv-JxFBSZdGoWY"
 uri = "file://bilal-portfolio-full.zip"
 type = "unspecified"
 title = "Bilal Portfolio — Full Source Code"
+
+[[outputs]]
+id = "CWDGYIVykPTLO5rchcrpx"
+uri = "file://bilal-portfolio-vercel.zip"
+type = "unspecified"
+title = "Bilal Portfolio — Vercel Ready (No Bugs)"
