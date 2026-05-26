@@ -6,3 +6,9 @@ id = "DyeGuruNu4qboh5KU3E8n"
 uri = "file://bilal-portfolio.zip"
 type = "unspecified"
 title = "Bilal Portfolio — Complete Source Code"
+
+[[outputs]]
+id = "yuU5L52Tv-JxFBSZdGoWY"
+uri = "file://bilal-portfolio-full.zip"
+type = "unspecified"
+title = "Bilal Portfolio — Full Source Code"
